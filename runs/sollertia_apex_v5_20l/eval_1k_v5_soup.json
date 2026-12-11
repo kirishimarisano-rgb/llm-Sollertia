@@ -1,0 +1,16 @@
+{
+  "ckpt": "/content/sollertia_runs/apex_v5_final/soup_chat_apex_v5_20l_fp16.pt",
+  "arch": "v0",
+  "n_loops": 4,
+  "hellaswag_acc": 34.2,
+  "n": 1000,
+  "lambada_acc": 18.9,
+  "lambada_ppl": 399.96,
+  "arc_easy_acc": 44.1,
+  "winogrande_acc": 51.3,
+  "distinct_4": 100.0,
+  "hellaswag_ci95": 2.94,
+  "lambada_ci95": 2.43,
+  "arc_easy_ci95": 3.08,
+  "winogrande_ci95": 3.1
+}

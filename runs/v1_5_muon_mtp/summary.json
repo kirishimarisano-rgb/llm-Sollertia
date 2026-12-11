@@ -1,0 +1,36 @@
+{
+  "run_name": "sollertia_v1_5_muon_mtp",
+  "arch": "v1",
+  "params": {
+    "total": 53011968,
+    "embedding": 25755648,
+    "sparse_ram": 0,
+    "non_embedding": 27256320
+  },
+  "best_val_loss": 4.4443,
+  "best_val_bpb": 1.3933,
+  "total_time_s": 4455.7,
+  "test_time_scaling": {
+    "2": {
+      "val_loss": 4.7004,
+      "val_bpb": 1.4736
+    },
+    "3": {
+      "val_loss": 4.4613,
+      "val_bpb": 1.3987
+    },
+    "4": {
+      "val_loss": 4.4443,
+      "val_bpb": 1.3933
+    },
+    "6": {
+      "val_loss": 4.4855,
+      "val_bpb": 1.4062
+    },
+    "8": {
+      "val_loss": 4.5562,
+      "val_bpb": 1.4284
+    }
+  },
+  "sample": "In physics, the conservation of energy states that must strengthen the \u2018relevant\u2019 systems of the Internet, and the environmental and social processes of the Internet, are all expressed in the fact that the Internet is not a \u2018confidence\u2019 of the media.\nSome of the majority of zoological and philosophical experiments are thought of as the most common communication in"
+}

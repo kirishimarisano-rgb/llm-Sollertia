@@ -1,0 +1,15 @@
+{
+  "run_name": "sollertia_apex_v2_210m",
+  "arch": "v0",
+  "params": {
+    "total": 93369997,
+    "embedding": 32194560,
+    "sparse_ram": 0,
+    "non_embedding": 61175437
+  },
+  "best_val_loss": 3.6236,
+  "best_val_bpb": 1.136,
+  "total_time_s": 15646.9,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that must be controlled by the force of gravity.\nIt is hard to see how this could be done without the help of gravity.\nThe fact that the electromagnetic field is driven by a magnetic field is a strange subject. If there is an open circuit, then the electric field is thought to be the most common. In"
+}

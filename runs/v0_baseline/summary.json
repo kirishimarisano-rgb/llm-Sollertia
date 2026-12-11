@@ -1,0 +1,14 @@
+{
+  "run_name": "sollertia_v0_baseline",
+  "arch": "v0",
+  "params": {
+    "total": 59979776,
+    "embedding": 25755648,
+    "non_embedding": 34224128
+  },
+  "best_val_loss": 4.8706,
+  "best_val_bpb": 1.527,
+  "total_time_s": 2247.4,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that must have been discovered in the modern world?\nIt is hard to see how hard it is to determine the expense of all sorts of energy. The difference is what is most important when it comes to the possibilities of the Endurance technology of the majority. It is the very best way to use the value of the Waste Intelligence"
+}

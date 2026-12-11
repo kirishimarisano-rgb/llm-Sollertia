@@ -1,0 +1,36 @@
+{
+  "run_name": "sollertia_apex_150m",
+  "arch": "v1",
+  "params": {
+    "total": 71234443,
+    "embedding": 25755648,
+    "sparse_ram": 16777216,
+    "non_embedding": 28701579
+  },
+  "best_val_loss": 3.799,
+  "best_val_bpb": 1.191,
+  "total_time_s": 14036.2,
+  "test_time_scaling": {
+    "2": {
+      "val_loss": 4.0155,
+      "val_bpb": 1.2589
+    },
+    "3": {
+      "val_loss": 3.8567,
+      "val_bpb": 1.2091
+    },
+    "4": {
+      "val_loss": 3.8261,
+      "val_bpb": 1.1995
+    },
+    "6": {
+      "val_loss": 3.8917,
+      "val_bpb": 1.2201
+    },
+    "8": {
+      "val_loss": 4.0232,
+      "val_bpb": 1.2613
+    }
+  },
+  "sample": "In physics, the conservation of energy states that must be controlled by the state must be enforced.\n- When an energy source generates electricity, it must be controlled by the state\u2019s electrical charge. The state must also be regulated by the state.\n- If an energy source produces electricity, it must be controlled by the state\u2019s electrical charge."
+}

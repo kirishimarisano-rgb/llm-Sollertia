@@ -1,0 +1,11 @@
+{
+  "ckpt": "/content/sollertia_runs/apex_v3_final/sft_apex_v3_fp16.pt",
+  "arch": "v0",
+  "n_loops": 4,
+  "hellaswag_acc": 35.0,
+  "n": 200,
+  "lambada_acc": 12.5,
+  "lambada_ppl": 2091.65,
+  "arc_easy_acc": 36.0,
+  "distinct_4": 100.0
+}

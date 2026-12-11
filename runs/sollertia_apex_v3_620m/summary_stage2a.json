@@ -1,0 +1,15 @@
+{
+  "run_name": "sollertia_apex_v3_stage2a",
+  "arch": "v0",
+  "params": {
+    "total": 93369997,
+    "embedding": 32194560,
+    "sparse_ram": 0,
+    "non_embedding": 61175437
+  },
+  "best_val_loss": 3.4565,
+  "best_val_bpb": 1.0836,
+  "total_time_s": 16689.4,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that must be controlled by the force of gravity are a function of the nature of electromagnetic radiation. The principle of conservation of energy states that the energy level must be at least not be in a state of thermodynamic equilibrium. The order of the thermodynamic equilibrium is defined as the rate of change of the charges of a proton"
+}

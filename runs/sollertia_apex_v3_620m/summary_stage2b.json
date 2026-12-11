@@ -1,0 +1,15 @@
+{
+  "run_name": "sollertia_apex_v3_anneal_150m",
+  "arch": "v0",
+  "params": {
+    "total": 93369997,
+    "embedding": 32194560,
+    "sparse_ram": 0,
+    "non_embedding": 61175437
+  },
+  "best_val_loss": 3.5216,
+  "best_val_bpb": 1.1041,
+  "total_time_s": 9587.8,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that describe the relative motion of particles in a closed system. When some particle is moved in a closed system, the velocity changes (in the case of speed of a moving object) and the velocity changes (in the case of time), the motion cancels the motion. For example, if the particles move in a straight line"
+}

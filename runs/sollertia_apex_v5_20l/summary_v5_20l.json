@@ -1,0 +1,15 @@
+{
+  "run_name": "sollertia_apex_v5_20l_200m",
+  "arch": "v0",
+  "params": {
+    "total": 129753749,
+    "embedding": 32194560,
+    "sparse_ram": 0,
+    "non_embedding": 97559189
+  },
+  "best_val_loss": 3.341,
+  "best_val_bpb": 1.0474,
+  "total_time_s": 22290.3,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that for the entire system, the energy is conserved and the total energy is conserved. The problem with conservation of energy is that it doesn\u2019t depend on the position of each member in the system. Basically, if there is no energy exchange, then the system would have no energy distribution. To find the answer"
+}

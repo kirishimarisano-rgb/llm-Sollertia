@@ -1,0 +1,10 @@
+{
+  "ckpt": "/content/sollertia_runs/sollertia_apex_v2_210m/best_sft_fp16.pt",
+  "arch": "v0",
+  "n_loops": 4,
+  "hellaswag_acc": 32.0,
+  "n": 200,
+  "lambada_acc": 9.5,
+  "lambada_ppl": 8501.02,
+  "distinct_4": 100.0
+}

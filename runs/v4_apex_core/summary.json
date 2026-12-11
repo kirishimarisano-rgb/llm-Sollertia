@@ -1,0 +1,36 @@
+{
+  "run_name": "sollertia_v4_apex_core",
+  "arch": "v1",
+  "params": {
+    "total": 101787659,
+    "embedding": 6438912,
+    "sparse_ram": 50331648,
+    "non_embedding": 45017099
+  },
+  "best_val_loss": 4.4585,
+  "best_val_bpb": 1.3978,
+  "total_time_s": 3791.7,
+  "test_time_scaling": {
+    "2": {
+      "val_loss": 5.3048,
+      "val_bpb": 1.6631
+    },
+    "3": {
+      "val_loss": 4.5571,
+      "val_bpb": 1.4287
+    },
+    "4": {
+      "val_loss": 4.4585,
+      "val_bpb": 1.3978
+    },
+    "6": {
+      "val_loss": 4.5307,
+      "val_bpb": 1.4204
+    },
+    "8": {
+      "val_loss": 4.6325,
+      "val_bpb": 1.4523
+    }
+  },
+  "sample": "In physics, the conservation of energy states that must be controlled and re-emerged and improved. Authors in this article have identified the geographic location of the conservation of all public places, and their methods for residential building work, under complete scientific work and compulsory time.\nSome of the examples be known here:\n- No. 4, No. 1, In"
+}

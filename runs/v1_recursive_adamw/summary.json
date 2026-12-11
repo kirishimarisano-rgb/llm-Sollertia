@@ -1,0 +1,35 @@
+{
+  "run_name": "sollertia_v1_recursive_adamw",
+  "arch": "v1",
+  "params": {
+    "total": 49433088,
+    "embedding": 25755648,
+    "non_embedding": 23677440
+  },
+  "best_val_loss": 4.7356,
+  "best_val_bpb": 1.4847,
+  "total_time_s": 3749.3,
+  "test_time_scaling": {
+    "2": {
+      "val_loss": 4.7785,
+      "val_bpb": 1.4981
+    },
+    "3": {
+      "val_loss": 4.7397,
+      "val_bpb": 1.4859
+    },
+    "4": {
+      "val_loss": 4.7356,
+      "val_bpb": 1.4847
+    },
+    "6": {
+      "val_loss": 4.7634,
+      "val_bpb": 1.4934
+    },
+    "8": {
+      "val_loss": 4.8111,
+      "val_bpb": 1.5083
+    }
+  },
+  "sample": "In physics, the conservation of energy states that must be controlled by the spiritual process, and to the destruction of nature, it generates the human mind, the ability to live as the living system.\nAt what is true, we may be aware that the natural resources of the human body can be triggered by natural resources that are thought to be the most. They are"
+}

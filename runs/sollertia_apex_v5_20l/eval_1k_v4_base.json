@@ -1,0 +1,16 @@
+{
+  "ckpt": "/content/sollertia_runs/apex_v5_final/base_1b_2k_fp16.pt",
+  "arch": "v0",
+  "n_loops": 4,
+  "hellaswag_acc": 33.9,
+  "n": 1000,
+  "lambada_acc": 19.8,
+  "lambada_ppl": 349.46,
+  "arc_easy_acc": 42.6,
+  "winogrande_acc": 51.9,
+  "distinct_4": 99.45,
+  "hellaswag_ci95": 2.93,
+  "lambada_ci95": 2.47,
+  "arc_easy_ci95": 3.06,
+  "winogrande_ci95": 3.1
+}

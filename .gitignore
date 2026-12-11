@@ -1,0 +1,18 @@
+# Large model weights, indexes, and binary datasets (upload checkpoints to GitHub Releases / Hugging Face instead!)
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.bin
+*.tar.gz
+*.zip
+
+# Logs and temporary directories
+*.log
+upload_tmp/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

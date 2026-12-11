@@ -1,0 +1,15 @@
+{
+  "run_name": "sollertia_v0_muon_mtp",
+  "arch": "v0",
+  "params": {
+    "total": 63356557,
+    "embedding": 25755648,
+    "sparse_ram": 0,
+    "non_embedding": 37600909
+  },
+  "best_val_loss": 4.4542,
+  "best_val_bpb": 1.3964,
+  "total_time_s": 2828.3,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that must be controlled by the earth\u2019s energy storage system in order to reach the level of energy efficiency and to make the distribution of energy.\nSome of the fundamental concepts in classifying the currents of energy technologies from high-energy products\nThe theoretical and computational theories that are thought to be likely to be used in"
+}

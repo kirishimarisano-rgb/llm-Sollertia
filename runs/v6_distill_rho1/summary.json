@@ -1,0 +1,36 @@
+{
+  "run_name": "sollertia_v6_distill_rho1",
+  "arch": "v1",
+  "params": {
+    "total": 71234443,
+    "embedding": 25755648,
+    "sparse_ram": 16777216,
+    "non_embedding": 28701579
+  },
+  "best_val_loss": 4.4272,
+  "best_val_bpb": 1.388,
+  "total_time_s": 6579.5,
+  "test_time_scaling": {
+    "2": {
+      "val_loss": 4.4989,
+      "val_bpb": 1.4104
+    },
+    "3": {
+      "val_loss": 4.425,
+      "val_bpb": 1.3873
+    },
+    "4": {
+      "val_loss": 4.4442,
+      "val_bpb": 1.3933
+    },
+    "6": {
+      "val_loss": 4.5594,
+      "val_bpb": 1.4294
+    },
+    "8": {
+      "val_loss": 4.6824,
+      "val_bpb": 1.468
+    }
+  },
+  "sample": "In physics, the conservation of energy states that we can take that advantage as a model.\nIt is hard to answer this question if you have questions like:\n- A lot of the assumptions for the development of a energy class may be relevant to your own needs.\n- Many data types have different characteristics that will provide more accurate and precise information. They are"
+}

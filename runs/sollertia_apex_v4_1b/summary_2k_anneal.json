@@ -1,0 +1,15 @@
+{
+  "run_name": "sollertia_apex_v4_2k_anneal",
+  "arch": "v0",
+  "params": {
+    "total": 93369997,
+    "embedding": 32194560,
+    "sparse_ram": 0,
+    "non_embedding": 61175437
+  },
+  "best_val_loss": 3.4252,
+  "best_val_bpb": 1.0738,
+  "total_time_s": 6483.9,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that must be conserved in order to achieve this equilibrium. In some instances, it is not necessary to determine the conservation of all energy states, but to determine the conservation of energy in a complete system.\nWe have already discussed conservation of energy and its related properties. For example, we would notice that in a complete system"
+}

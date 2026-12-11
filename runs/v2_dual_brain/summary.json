@@ -1,0 +1,36 @@
+{
+  "run_name": "sollertia_v2_dual_brain",
+  "arch": "v1",
+  "params": {
+    "total": 104525698,
+    "embedding": 25755648,
+    "sparse_ram": 50331648,
+    "non_embedding": 28438402
+  },
+  "best_val_loss": 4.4394,
+  "best_val_bpb": 1.3918,
+  "total_time_s": 4903.4,
+  "test_time_scaling": {
+    "2": {
+      "val_loss": 4.5454,
+      "val_bpb": 1.425
+    },
+    "3": {
+      "val_loss": 4.4518,
+      "val_bpb": 1.3957
+    },
+    "4": {
+      "val_loss": 4.4394,
+      "val_bpb": 1.3918
+    },
+    "6": {
+      "val_loss": 4.4752,
+      "val_bpb": 1.403
+    },
+    "8": {
+      "val_loss": 4.5366,
+      "val_bpb": 1.4223
+    }
+  },
+  "sample": "In physics, the conservation of energy states that, the production of energy States, and the geographical and international population, has been linked to human activities, the development of the AOC, the development of the AOC, and the development of the AOC. The high level of international knowledge has been pointed out by the press and the international community, and yet,"
+}

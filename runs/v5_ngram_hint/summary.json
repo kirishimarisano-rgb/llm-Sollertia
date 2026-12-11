@@ -1,0 +1,36 @@
+{
+  "run_name": "sollertia_v5_ngram_hint",
+  "arch": "v1",
+  "params": {
+    "total": 71234443,
+    "embedding": 25755648,
+    "sparse_ram": 16777216,
+    "non_embedding": 28701579
+  },
+  "best_val_loss": 4.4061,
+  "best_val_bpb": 1.3813,
+  "total_time_s": 5047.8,
+  "test_time_scaling": {
+    "2": {
+      "val_loss": 4.6377,
+      "val_bpb": 1.4539
+    },
+    "3": {
+      "val_loss": 4.4559,
+      "val_bpb": 1.397
+    },
+    "4": {
+      "val_loss": 4.44,
+      "val_bpb": 1.392
+    },
+    "6": {
+      "val_loss": 4.4844,
+      "val_bpb": 1.4059
+    },
+    "8": {
+      "val_loss": 4.5614,
+      "val_bpb": 1.43
+    }
+  },
+  "sample": "In physics, the conservation of energy states that, the production of energy as a whole has had a significant threat to the environmental and agricultural human activities.\nWhat causes the distribution of energy?\nSome studies have shown that energy is not only a powerful environmental problem, but also of an impact on wildlife and natural resources. It may be that environmental factors such as climate"
+}

@@ -1,0 +1,15 @@
+{
+  "run_name": "sollertia_apex_v4_940m",
+  "arch": "v0",
+  "params": {
+    "total": 93369997,
+    "embedding": 32194560,
+    "sparse_ram": 0,
+    "non_embedding": 61175437
+  },
+  "best_val_loss": 3.3837,
+  "best_val_bpb": 1.0608,
+  "total_time_s": 23786.4,
+  "test_time_scaling": {},
+  "sample": "In physics, the conservation of energy states that matter has no inherent direction or energy, and that the energy in an object is constant. The principle of conservation of energy states that the energy in an object is always conserved in a physical system.\n\nThe conservation of energy states states that matter is always conserved in an environment, and that if something is not"
+}
